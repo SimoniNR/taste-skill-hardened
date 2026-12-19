@@ -1,0 +1,26 @@
+{
+  "derivative": "2.5.1-hardened.1",
+  "upstream": "https://github.com/Leonxlnx/taste-skill",
+  "tag": "v2.5.1",
+  "commit": "f6b76575f949707b4e3c37cd86cb44b0b98643e8",
+  "globalInstallationPerformed": false,
+  "existingProjectsOrGlobalAgentConfigurationsChanged": false,
+  "vendored": [
+    {
+      "name": "DOMPurify",
+      "version": "3.4.17",
+      "commit": "a77a3e78b59f72fa4d1c83f22e121ad9cc7d3575",
+      "files": [
+        {
+          "path": "skills/taste-skill/assets/security/purify.mjs",
+          "sha256": "60c5d5ccbb466de3de3ba863461a92bf134f8c156cef7992da43e0f659bc5cbd"
+        },
+        {
+          "path": "skills/taste-skill/assets/security/purify.js",
+          "sha256": "a7b6dc750251c79c95592d6abf8908bcecb51319b0b5c4194b82222566ed29b9"
+        }
+      ],
+      "license": "skills/taste-skill/assets/security/DOMPurify-LICENSE.txt"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+✔ public assets, index requests, HEAD and gzip still work (45.953ms)
+✔ home directories and filesystem roots cannot become public preview roots (1.6944ms)
+✔ denies private/traversal URL /.env (1.6786ms)
+✔ denies private/traversal URL /%2eenv (1.0833ms)
+✔ denies private/traversal URL /.git/config (1.1167ms)
+✔ denies private/traversal URL /.taste-skill/report.json (1.7322ms)
+✔ denies private/traversal URL /credentials.json (2.1593ms)
+✔ denies private/traversal URL /secret.txt (1.1134ms)
+✔ denies private/traversal URL /key.pem (1.0435ms)
+✔ denies private/traversal URL /package.json (1.1872ms)
+✔ denies private/traversal URL /unknown.bin (2.6233ms)
+✔ denies private/traversal URL /../site-private/data.json (0.9666ms)
+✔ denies private/traversal URL /%2e%2e%2fsite-private/data.json (0.7759ms)
+✔ denies private/traversal URL /%2e%2e/site-private/data.json (0.8334ms)
+✔ denies private/traversal URL /%252e%252e%252fsite-private/data.json (0.7161ms)
+✔ denies private/traversal URL /..%5csite-private%5cdata.json (0.7425ms)
+✔ denies private/traversal URL /data.json::$DATA (1.0291ms)
+✔ denies private/traversal URL /%00 (1.2209ms)
+✔ denies private/traversal URL /%zz (1.2665ms)
+✔ denies private/traversal URL /C:/Windows/win.ini (1.4672ms)
+✔ blocks cross-site requests, foreign Origin, DNS rebinding Host and mutations (5.0007ms)
+✔ rejects outward and inward directory junctions/symlinks (6.6812ms)
+✔ profile parents outside OS temp and project .taste-skill are refused (3.3617ms)
+✔ profiles are unique children; pre-existing parents and sibling run-* folders survive (12.4571ms)
+✔ cleanup refuses a replaced ownership marker and symlinked profile (18.5025ms)
+✔ icon measurement rejects dangerous --profile before network work and preserves sentinel (84.0337ms)
+✔ launch configuration preserves WebGL without unsafe sandbox/GPU bypasses (0.2749ms)
+✔ downloaded SVG validation rejects active content, namespaces, malformed XML and references (1.589ms)
+✔ download validation preserves every bundled SVG without dropping visual primitives (873.3648ms)
+✔ Node source walking is confined while framework source files remain readable (3.1162ms)
+✔ generated attribute text and credit URLs cannot become active markup (0.4544ms)
+✔ malicious Iconify JSON is refused before SVG output, with no network dependency (97.5955ms)
+✔ photo credits escape hostile metadata and refuse javascript links (730.6754ms)
+✔ gallery publication refuses existing output instead of recursively wiping it (146.6926ms)
+✔ Claude Stop hook refuses project fallback code and runs only its trusted skill location (230.7599ms)
+✔ project photo-search metadata cannot request a local-file copy (135.627ms)
+✔ copied assets keep their Node helper dependencies without a sibling scripts directory (1934.5439ms)
+ℹ tests 37
+ℹ suites 0
+ℹ pass 37
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5078.6107

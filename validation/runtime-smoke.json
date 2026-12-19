@@ -1,0 +1,17 @@
+{
+  "gate": {
+    "passed": true,
+    "expectedExit": 1,
+    "actualExit": 1,
+    "line": "GATE: FAIL 7 (round 1 of 3)",
+    "openFindings": 7,
+    "evidence": "Incomplete design is blocked; browser checks ran, not bypassed."
+  },
+  "performance": {
+    "passed": true,
+    "actualExit": 0,
+    "complete": true,
+    "checks": 22,
+    "failRows": []
+  }
+}

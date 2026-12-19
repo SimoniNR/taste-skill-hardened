@@ -1,0 +1,189 @@
+[
+ {
+  "page": "assets/layout/hero-centred.html",
+  "code": 0,
+  "secs": 101,
+  "fails": {},
+  "held": {},
+  "warns": 24,
+  "notCheckedAt": [],
+  "error": ""
+ },
+ {
+  "page": "assets/layout/hero-collage.html",
+  "code": 0,
+  "secs": 72,
+  "fails": {},
+  "held": {},
+  "warns": 23,
+  "notCheckedAt": [],
+  "error": ""
+ },
+ {
+  "page": "assets/layout/hero-editorial.html",
+  "code": 0,
+  "secs": 73,
+  "fails": {},
+  "held": {},
+  "warns": 32,
+  "notCheckedAt": [],
+  "error": ""
+ },
+ {
+  "page": "assets/layout/hero-film.html",
+  "code": 0,
+  "secs": 69,
+  "fails": {},
+  "held": {},
+  "warns": 26,
+  "notCheckedAt": [],
+  "error": ""
+ },
+ {
+  "page": "assets/layout/hero-photo.html",
+  "code": 0,
+  "secs": 69,
+  "fails": {},
+  "held": {},
+  "warns": 25,
+  "notCheckedAt": [],
+  "error": ""
+ },
+ {
+  "page": "assets/layout/hero-place.html",
+  "code": 0,
+  "secs": 71,
+  "fails": {},
+  "held": {},
+  "warns": 14,
+  "notCheckedAt": [],
+  "error": ""
+ },
+ {
+  "page": "assets/layout/hero-product.html",
+  "code": 0,
+  "secs": 68,
+  "fails": {},
+  "held": {},
+  "warns": 26,
+  "notCheckedAt": [],
+  "error": ""
+ },
+ {
+  "page": "assets/layout/hero-split.html",
+  "code": 0,
+  "secs": 69,
+  "fails": {},
+  "held": {},
+  "warns": 21,
+  "notCheckedAt": [],
+  "error": ""
+ },
+ {
+  "page": "assets/layout/hero-statement.html",
+  "code": 0,
+  "secs": 67,
+  "fails": {},
+  "held": {},
+  "warns": 23,
+  "notCheckedAt": [],
+  "error": ""
+ },
+ {
+  "page": "assets/layout/hero-triptych.html",
+  "code": 0,
+  "secs": 71,
+  "fails": {},
+  "held": {},
+  "warns": 30,
+  "notCheckedAt": [],
+  "error": ""
+ },
+ {
+  "page": "assets/layout/hero-word.html",
+  "code": 0,
+  "secs": 68,
+  "fails": {},
+  "held": {},
+  "warns": 19,
+  "notCheckedAt": [],
+  "error": ""
+ },
+ {
+  "page": "assets/starter.html",
+  "code": 1,
+  "secs": 76,
+  "fails": {},
+  "held": {
+   "assets": [
+    1440,
+    1440,
+    1440
+   ],
+   "empty-visual": [
+    1440,
+    1440,
+    390,
+    390,
+    390
+   ],
+   "placeholder": [
+    1440,
+    1440
+   ],
+   "copy-fact": [
+    1440
+   ],
+   "links": [
+    1440,
+    1440,
+    1440,
+    1440,
+    1440,
+    1440,
+    1440,
+    1440,
+    1440,
+    1440,
+    1440,
+    1440,
+    1440,
+    1440,
+    1440,
+    1440,
+    1440,
+    1440,
+    1440,
+    1440,
+    1440,
+    1440
+   ],
+   "lang": [
+    1440
+   ]
+  },
+  "warns": 21,
+  "notCheckedAt": [],
+  "error": ""
+ },
+ {
+  "page": "assets/moments/_demo/in-page-service.html",
+  "code": 0,
+  "secs": 84,
+  "fails": {},
+  "held": {},
+  "warns": 18,
+  "notCheckedAt": [],
+  "error": ""
+ },
+ {
+  "page": "assets/moments/_demo/in-page.html",
+  "code": 0,
+  "secs": 97,
+  "fails": {},
+  "held": {},
+  "warns": 20,
+  "notCheckedAt": [],
+  "error": ""
+ }
+]

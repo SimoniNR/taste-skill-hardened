@@ -1,0 +1,12 @@
+{
+  "name": "taste-skill-hardened",
+  "version": "2.5.1-hardened.1",
+  "description": "Local security-hardened Taste Skill 2.5.1",
+  "skills": [
+    "./skills/taste-skill"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Local derivative; upstream Leonxlnx"
+  }
+}

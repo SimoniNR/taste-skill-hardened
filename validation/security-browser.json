@@ -1,0 +1,68 @@
+{
+  "browser": "Chrome/157.0.8103.38",
+  "flags": [
+    "--headless=new",
+    "--remote-debugging-port=0",
+    "--no-first-run",
+    "--no-default-browser-check",
+    "--mute-audio",
+    "--remote-debugging-address=127.0.0.1",
+    "--disable-extensions",
+    "about:blank"
+  ],
+  "tests": [
+    {
+      "name": "HTML/SVG payloads are inert in Chromium",
+      "pass": true,
+      "evidence": {
+        "payloads": 7,
+        "executed": 0,
+        "unsafe": []
+      }
+    },
+    {
+      "name": "letter scene preserves hostile copy as text while keeping its animated pivot",
+      "pass": true,
+      "evidence": {
+        "sameText": true,
+        "images": 0,
+        "pivot": true,
+        "executed": 0
+      }
+    },
+    {
+      "name": "all bundled SVGs retain their drawing geometry and paint servers",
+      "pass": true,
+      "evidence": {
+        "svgFiles": 958,
+        "changedGeometry": 0
+      }
+    },
+    {
+      "name": "normal sandboxed Chrome still provides WebGL2",
+      "pass": true,
+      "evidence": {
+        "webgl2": true,
+        "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+      }
+    },
+    {
+      "name": "gradient and masked SVG icons render identically through the hardened server",
+      "pass": true,
+      "evidence": {
+        "compared": 16,
+        "failures": []
+      }
+    },
+    {
+      "name": "UI library loads all fragments through the sanitizer",
+      "pass": true,
+      "evidence": {
+        "ready": "1",
+        "fragments": 20,
+        "canvases": 1
+      }
+    }
+  ],
+  "iconFiles": 958
+}

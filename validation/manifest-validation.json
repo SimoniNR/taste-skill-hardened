@@ -1,0 +1,28 @@
+{
+  "claude": {
+    "success": true,
+    "errors": [],
+    "warnings": [],
+    "listingWarnings": [
+      {
+        "code": "ICON_MISSING",
+        "severity": "warning",
+        "message": "No icon"
+      }
+    ]
+  },
+  "codex": {
+    "source": "local",
+    "path": "./",
+    "frontmatterAndManifestChecks": "passed; native host activation not performed"
+  },
+  "syntax": {
+    "checked": 166,
+    "failures": 0
+  },
+  "preserved": {
+    "originalFiles": 1663,
+    "missing": 0,
+    "changedOriginalReferenceLibrariesStylesOrImages": 0
+  }
+}
